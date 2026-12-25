@@ -39,9 +39,13 @@ Custom YOLOv12 model for barn camera video, multi-object tracking with ReID for 
 A YOLO-based deep learning model that identifies wildcats from their visual attributes, to support wildlife monitoring and conservation.
 `YOLO` `Deep Learning` `Computer Vision`
 
-**🤖 Generative AI Agent on AWS Bedrock**
+**🤖 Generative AI Agent on AWS Bedrock** · public demo: [bedrock-rag-assistant](https://github.com/BilalShaikh007/bedrock-rag-assistant)
 An AI agent with Claude 3 Sonnet using RAG, knowledge bases and guardrails, with real-time data through AWS Lambda (serverless) and PII masking.
 `AWS Bedrock` `RAG` `Lambda` `LLMs`
+
+**🎯 Multi-Object Tracking with YOLO + SORT** · [yolo-multi-object-tracking](https://github.com/BilalShaikh007/yolo-multi-object-tracking)
+Open-source tracker written from scratch (Kalman filter + Hungarian matching on IoU), YOLO detection, an offline demo and unit tests.
+`YOLO` `SORT` `Kalman Filter` `OpenCV` `pytest`
 
 ## 🛠️ Tech stack
 
